@@ -11,7 +11,7 @@ Steps to use this Proyect:
 
 DB Diagram:
 
-![](http://i.imgur.com/wwXKRAZ.png?1)
+![](http://i.imgur.com/xf0xtMR.png?1)
 
 *Pregunta,Respuesta,Tema's Missing:
  Contenido
