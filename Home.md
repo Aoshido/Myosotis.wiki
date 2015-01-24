@@ -13,3 +13,6 @@ DB Diagram:
 
 ![](http://i.imgur.com/wwXKRAZ.png?1)
 
+*Pregunta,Respuesta,Tema's Missing:
+ Contenido
+
