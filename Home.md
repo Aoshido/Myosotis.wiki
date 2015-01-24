@@ -7,3 +7,9 @@ Steps to use this Proyect:
  - Move contents of aosymf~ to aosymf
  - Vagrant ssh
  - Change Vagrant user password
+ - Composer update
+
+DB Diagram:
+
+![](http://i.imgur.com/wwXKRAZ.png?1)
+
